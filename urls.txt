@@ -1,0 +1,6 @@
+# 在这里写要提交索引的 URL，每行一个
+# 以 # 开头的行会被忽略
+# 支持完整 URL 或相对路径，例如：
+# https://your-domain.com/article-1
+# https://your-domain.com/article-2
+# /blog/post-3

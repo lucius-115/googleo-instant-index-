@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.cache/
+accounts/*.json
+!accounts/.gitkeep
+*.log
+.env
+original-repo/

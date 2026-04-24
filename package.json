@@ -1,0 +1,33 @@
+{
+  "name": "google-batch-indexer",
+  "version": "1.0.0",
+  "description": "批量把网站未收录的链接提交到 Google Indexing API，支持多 service account 轮换",
+  "main": "dist/index.js",
+  "bin": {
+    "gbi": "dist/cli.js"
+  },
+  "scripts": {
+    "start": "ts-node src/cli.ts",
+    "index": "ts-node src/cli.ts",
+    "diagnose": "ts-node src/diagnose.ts",
+    "build": "tsc",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [
+    "google",
+    "indexing",
+    "seo",
+    "search-console",
+    "batch"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "131.0.0",
+    "picocolors": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
